@@ -43,6 +43,23 @@ BENGHAFFOR Mohamed Yasser, BELLIL Abdelkader Hocine
 
 Documentation and system design phase.
 
+
+## 7. Documentation Categories
+
+- [Hardware Documentation](Category-Hardware)
+- [Software Documentation](Category-Software)
+
+## 8. Technical Modules
+
+- [Module‐1‐Sensor‐and‐Acquisition](Module‐1‐Sensor‐and‐Acquisition)
+- [Module‐2‐Communication‐IoT](Module‐2‐Communication‐IoT)
+- [Module‐3‐Interface‐utilisateur](Module‐3‐Interface‐utilisateur)
+
+
+## 9. Reusable Documentation
+
+- [Module Template](Module-Template)
+
 ---
 
 *Collaborative technical documentation – TP3.*

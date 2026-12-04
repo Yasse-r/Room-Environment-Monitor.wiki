@@ -7,7 +7,7 @@
 
 ### Project Documentation
 
-- [[Cahier-des-charges|Cahier-des-charges]]
+- [[Cahier%E2%80%90des%E2%80%90charges|Cahier-des-charges]]
 
 ### Hardware
 

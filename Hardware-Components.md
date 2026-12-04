@@ -10,7 +10,10 @@ The DHT11 is a low-cost digital sensor that measures both ambient temperature an
 The DHT11 Outputs are:
 - Temperature (°C)
 - Relative humidity (%)
-
+Other infos : 
+- resolution (1 °C / 1 %). 
+- supply voltage (3.3-5.5 V).
+- it uses a proprietary single-wire protocol (not I2C).
 ## 3. Connections
 
 | DHT11 Pin | ESP32 Connection |

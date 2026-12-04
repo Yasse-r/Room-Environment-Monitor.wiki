@@ -23,7 +23,7 @@
 - [T6](Scenarios-de-test#t6)
 
 ## Related commits
-- (to add)
+- [Add Fatima to the project team](https://github.com/Yasse-r/Room-Environment-Monitor/wiki/Home/68ad32e478adea7c7c376d4fbcb9b87dd8929572)
 
 ## Related pages
 - [Sprint Backlog](Sprint-Backlog)

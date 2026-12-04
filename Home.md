@@ -22,6 +22,24 @@ The ESP32 collects sensor measurements and transmits them through Wi-Fi to a web
 8. [Technical Modules](#8-technical-modules)
 
 
+
+## Project Information
+
+| Property | Description |
+|---|---|
+| Project Name | Room Temperature and Humidity Monitor |
+| Project Type | Internet of Things (IoT) |
+| Microcontroller | ESP32 |
+| Sensor | DHT11 |
+| Communication | Wi-Fi |
+| Protocol | HTTP / MQTT |
+| User Interface | Web Dashboard |
+| Programming Language | C++ / JavaScript |
+| Project Status | Design and Development |
+
+---
+
+
 ## 2. Project Objectives
 
 - Measure room temperature.

@@ -9,6 +9,19 @@ This project aims to develop an IoT system capable of measuring room temperature
 
 The ESP32 collects sensor measurements and transmits them through Wi-Fi to a web dashboard where users can monitor environmental conditions.
 
+
+## Table of Contents
+
+1. [Project Overview](#1-project-overview)
+2. [Project Objectives](#2-project-objectives)
+3. [System Architecture](#3-system-architecture)
+4. [Technical Documentation](#4-technical-documentation)
+5. [Project Team](#5-project-team)
+6. [Project Status](#6-project-status)
+7. [Documentation Categories](#7-documentation-categories)
+8. [Technical Modules](#8-technical-modules)
+
+
 ## 2. Project Objectives
 
 - Measure room temperature.

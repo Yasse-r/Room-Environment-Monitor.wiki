@@ -1,38 +1,42 @@
 
 # Project Navigation
 
-**[Home](Home)**
+**[[Home|Home]]**
 
 ---
 
 ### Project Documentation
 
-- [Cahier‐des‐charges](Cahier‐des‐charges)
-- [Hardware Components](Hardware-Components)
-- [Code Source](Code-source)
+- [[Cahier-des-charges|Cahier des charges]]
 
-### Technical Modules
+### Hardware
 
-- [Module 1 - Sensor and Acquisition](Module-1-Sensor-and-Acquisition)
-- [Module 2 - Communication IoT](Module-2-Communication-IoT)
-- [Module 3 - User Interface](Module-3-Interface-utilisateur)
+- [[Hardware-Components|Hardware Components]]
+- [[Category-Hardware|Hardware Category]]
+- [[Module-1-Sensor-and-Acquisition|Module 1 - Sensor and Acquisition]]
 
-### Categories
+### Communication
 
-- [Hardware](Category-Hardware)
-- [Software](Category-Software)
+- [[Module-2-Communication-IoT|Module 2 - Communication IoT]]
+
+### Software
+
+- [[Category-Software|Software Category]]
+- [[Code-source|Source Code]]
+- [[Module-3-Interface-utilisateur|Module 3 - User Interface]]
 
 ### Testing and Validation
 
-- [Test Scenarios](Scenarios-de-test)
-- [Results and Screenshots](Resultats-et-captures)
+- [[Scenarios-de-test|Test Scenarios]]
+- [[Resultats-et-captures|Results and Screenshots]]
 
 ### Collaboration
 
-- [Collaboration](Collaboration)
-- [Discussion and Validation](Discussion-page-to-validate-changes)
-- [History and Contributions](Historique-et-contributions)
+- [[Collaboration|Collaboration]]
+- [[Discussion-page-to-validate-changes|Discussion and Validation]]
+- [[Historique-et-contributions|History and Contributions]]
 
 ### Documentation Tools
 
-- [Module Template](Module-Template)
+- [[Module-Template|Module Template]]
+- [[Navigation-Map|Navigation Map]]

@@ -5,7 +5,7 @@
 |---|---|
 | ID | US-08 |
 | Title | Wi-Fi data transmission |
-| Owner | Your Name |
+| Owner | Yasser |
 | Module | Module 2 |
 | Story Points | 3 |
 | Status | To do |

@@ -19,3 +19,13 @@
 ## Related pages
 - [[Home]]
 - [[Resultats-et-captures]]
+
+## Test details
+
+### T5
+Open the web page and check that live values are displayed.
+Story: [US-05](US-05-Real-time-display#story)
+
+### T6
+Exceed the temperature threshold and check that the visual alert appears.
+Story: [US-06](US-06-Temperature-alert#story)

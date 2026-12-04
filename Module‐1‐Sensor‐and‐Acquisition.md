@@ -5,7 +5,7 @@
 ## ## Information box
 | | |
 |---|---|
-| **Owner** | Name A |
+| **Owner** | Abdelkader |
 | **Status** | In progress |
 | **Components** | ESP32 DevKit, DHT11 sensor, 10 kΩ resistor, jumper wires, breadboard |
 | **Last updated** | 04/12/2026 |

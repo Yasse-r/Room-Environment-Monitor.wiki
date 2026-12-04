@@ -74,7 +74,7 @@ void loop() {
   Serial.println(" %");
 }
 ```
-Full source file: add the link to your GitHub repository here.
+Full source file: https://github.com/Yasse-r/Room-Environment-Monitor/
 
 ## Tests
 See [[Scenarios-de-test]].

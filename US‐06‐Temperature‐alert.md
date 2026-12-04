@@ -8,7 +8,7 @@
 | Priority | Medium |
 | Story points | 2 |
 | Sprint | Sprint 2 |
-| Status | To do |
+| Status | In progress |
 
 ## Story
 **As a** room manager,

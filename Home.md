@@ -68,7 +68,7 @@ The system consists of four main components:
 
 ## 5. Project Team
 
-BENGHAFFOR Mohamed Yasser, BELLIL Abdelkader Hocine
+BENGHAFFOR Mohamed Yasser, BELLIL Abdelkader Hocine, BEY Fatima 
 
 ## 6. Project Status
 

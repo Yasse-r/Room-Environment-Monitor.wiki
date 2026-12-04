@@ -5,7 +5,7 @@
 ## Information box
 | | |
 |---|---|
-| **Owner** | Name B |
+| **Owner** | Abdelkader |
 | **Status** | In progress |
 | **Components** | ESP32 (Wi-Fi), MQTT protocol, public broker (e.g. test.mosquitto.org) |
 | **Last updated** | 04/12/2026 |

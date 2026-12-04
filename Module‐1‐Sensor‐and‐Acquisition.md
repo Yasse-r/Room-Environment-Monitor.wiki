@@ -6,7 +6,7 @@
 | | |
 |---|---|
 | **Owner** | Abdelkader |
-| **Status** | In progress |
+| **Status** | Done |
 | **Components** | ESP32 DevKit, DHT11 sensor, 10 kΩ resistor, jumper wires, breadboard |
 | **Last updated** | 04/12/2026 |
 
@@ -58,10 +58,11 @@ void setup() {
 }
 
 void loop() {
-  delay(2000);
+  delay(1000);
   float h = dht.readHumidity();
   float t = dht.readTemperature();
-
+   
+  delay(1000);
   if (isnan(h) || isnan(t)) {
     Serial.println("Failed to read from DHT sensor!");
     return;

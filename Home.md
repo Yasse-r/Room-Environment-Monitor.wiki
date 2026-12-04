@@ -1,0 +1,48 @@
+
+# Room Temperature and Humidity Monitoring System
+
+Welcome to the technical documentation of our IoT-based Room Temperature and Humidity Monitoring System.
+
+## 1. Project Overview
+
+This project aims to develop an IoT system capable of measuring room temperature and relative humidity using a DHT11 sensor connected to an ESP32 microcontroller.
+
+The ESP32 collects sensor measurements and transmits them through Wi-Fi to a web dashboard where users can monitor environmental conditions.
+
+## 2. Project Objectives
+
+- Measure room temperature.
+- Measure relative humidity.
+- Collect data using a DHT11 sensor.
+- Process measurements using an ESP32.
+- Transmit data through Wi-Fi.
+- Display real-time measurements on a web dashboard.
+
+## 3. System Architecture
+
+The system consists of four main components:
+
+1. Sensor and Data Acquisition
+2. ESP32 and Data Processing
+3. Wi-Fi Communication
+4. Web Dashboard and Data Visualization
+
+## 4. Technical Documentation
+
+- [System Architecture](System-Architecture)
+- [Hardware Components](Hardware-Components)
+- [Software Design](Software-Design)
+- [Technical Modules](Technical-Modules)
+- [Testing and Validation](Testing-and-Validation)
+
+## 5. Project Team
+
+Add the names of all project contributors here.
+
+## 6. Project Status
+
+Documentation and system design phase.
+
+---
+
+*Collaborative technical documentation – TP3.*

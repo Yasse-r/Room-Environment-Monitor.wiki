@@ -37,7 +37,7 @@ The system consists of four main components:
 
 ## 5. Project Team
 
-Add the names of all project contributors here.
+BENGHAFFOR Mohamed Yasser, BELLIL Abdelkader Hocine
 
 ## 6. Project Status
 

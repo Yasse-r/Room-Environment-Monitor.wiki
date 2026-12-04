@@ -5,7 +5,7 @@
 ## Information box
 | | |
 |---|---|
-| **Owner** | Name B |
+| **Owner** | Yasser |
 | **Status** | To do |
 | **Components** | HTML/JavaScript page, MQTT.js library, web browser |
 | **Last updated** | 04/12/2026 |

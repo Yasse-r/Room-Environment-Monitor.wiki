@@ -3,7 +3,7 @@
 | Information | Details |
 |---|---|
 | Story ID | US-06 |
-| Author | Fatima |
+| Author | Abdelkader |
 | Module | Module 3 |
 | Priority | Medium |
 | Story points | 2 |
